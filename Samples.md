@@ -1,3 +1,7 @@
+First load in the Overtone packages:
+
+`(use 'overtone.live)`
+
 To load a sample from Freesound.org, define a variable like this:
 
 `(def stick (freesound 82280))`
@@ -8,9 +12,15 @@ To play the sample:
 
 `(stick)`
 
-You can alter the playback like so:
+You can alter the playback volume:
+
+`(stick :amp 0.5)`
+
+To play two samples together:
 
 ```
-;; Reduce the volume:
-(stick :amp 0.5)
+;; Load another sample
+(def kick (freesound 56430))
+;; Play both together
+(kick)(stick)
 ```
