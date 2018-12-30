@@ -16,6 +16,11 @@ You can alter the playback volume:
 
 `(stick :amp 0.5)`
 
+And the rate, or pitch:
+
+`(stick :rate 0.5) ; slower = lower`
+`(stick :rate 2) ; faster = higher`
+
 To play two samples together:
 
 ```
