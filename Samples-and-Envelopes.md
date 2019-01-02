@@ -6,13 +6,17 @@ First load in the Overtone packages:
 
 To load a sample from Freesound.org, define a variable like this:
 
-`(def stick (freesound 82280))`
-`(def guitar (freesound 336255))`
+```
+(def stick (freesound 82280))
+(def guitar (freesound 336255))
+```
 
 Let's play them to see how they sound:
 
-`(stick)`
-`(guitar)`
+```
+(stick)
+(guitar)
+```
 
 Now let's wrap them in an envelope, this one changes the end of the sample:
 
