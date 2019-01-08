@@ -31,3 +31,5 @@ To play two samples together:
 ;; Play both together
 (kick)(stick)
 ```
+
+Read more on the Overtone Wiki: https://github.com/overtone/overtone/wiki/Buffers-and-audio-files
